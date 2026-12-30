@@ -1,0 +1,62 @@
+# gnome-aqua — pacotes do ambiente GNOME (Arch, x86-64)
+# Curado a partir dos pacotes presentes na build Aqua GNOME 2026-12-30 e
+# das receitas/docs (ver ORIGENS.md). Não é a lista completa da ISO:
+# base, kernel, drivers, instalador e variantes ficam fora deste repo.
+# Linhas comentadas = incertas ou fora do âmbito do desktop.
+
+## GNOME core
+gnome-shell
+gdm
+gnome-session
+gnome-settings-daemon
+gnome-control-center
+mutter
+dconf
+nautilus
+gnome-terminal
+gnome-text-editor
+gnome-calculator
+gnome-calendar
+gnome-weather
+gnome-software
+gnome-shell-extensions
+gnome-shell-extension-appindicator
+gnome-shell-extension-blur-my-shell
+gnome-shell-extension-desktop-icons-ng
+# TODO: dash2dock-lite@icedman.github.com (dock com zoom) e
+# globalmenu@ShiroOSL.github.io (barra de menus pt-PT) estavam no rootfs
+# sem pacote pacman identificado — confirmar origem (AUR/manual) e os
+# patches Aqua antes de listar aqui.
+# gnome-shell-extension-dash-to-panel estava instalado mas não é a dock
+# ativa (Dash2Dock substitui-a) — confirmar se sai da lista.
+
+## Tema e fonte
+whitesur-gtk-theme
+whitesur-icon-theme
+whitesur-cursor-theme-git
+inter-font
+appmenu-gtk-module
+# ttf-dejavu  # incerto: a receita de login usa DejaVuSans-Bold.ttf do rootfs
+
+## Aplicações do desktop
+firefox
+firefox-i18n-pt-pt
+qbittorrent
+ollama
+# epiphany (Web) foi removido de propósito na build 2026-12-29 — não listar.
+
+## Pacotes, AUR e Flatpak
+octopi
+yay-bin
+flatpak
+# Flathub ligado de origem: seed/remote não versionado (ver ORIGENS.md).
+# Chaotic-AUR: pendente de decisão — não incluir.
+
+## Rede e Bluetooth
+networkmanager
+bluez
+bluez-utils
+gnome-bluetooth
+
+## Fora do âmbito do desktop (não listar sem decisão)
+# calamares  # instalador; branding Aqua ainda não extraído

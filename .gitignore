@@ -1,0 +1,23 @@
+# Imagens e rootfs nunca entram neste repo
+*.iso
+*.img
+*.sfs
+*.squashfs
+rootfs*/
+airootfs*/
+isoextract/
+
+# Gerados
+__pycache__/
+*.pyc
+*.log
+provas/
+
+# Segredos e dados locais
+.env
+*.env
+*secret*
+*credential*
+*.pem
+*.key
+id_rsa*
