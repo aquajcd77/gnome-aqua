@@ -1,0 +1,30 @@
+# Aqua Linux — botões semáforo à esquerda, teclado pt, tema WhiteSur.
+# O aqua-theme.sh reforça o mesmo na sessão; estes defaults valem
+# também para utilizadores novos e para o ecrã de login (GDM lê o
+# system-db). Língua: /etc/locale.conf (pt_PT.UTF-8).
+[org/gnome/desktop/wm/preferences]
+button-layout='close,minimize,maximize:'
+theme='WhiteSur-Light'
+
+[org/gnome/desktop/interface]
+gtk-theme='WhiteSur-Light'
+icon-theme='WhiteSur'
+cursor-theme='WhiteSur-cursors'
+font-name='Inter 11'
+clock-format='24h'
+enable-animations=true
+
+[org/gnome/desktop/input-sources]
+sources=[('xkb', 'pt')]
+mru-sources=[('xkb', 'pt')]
+
+[org/gnome/desktop/calendar]
+show-weekdate=true
+
+[org/gnome/desktop/background]
+picture-uri='file:///usr/share/backgrounds/aqua/aqua-ano-novo-2027.jpg'
+picture-uri-dark='file:///usr/share/backgrounds/aqua/aqua-ano-novo-2027.jpg'
+picture-options='zoom'
+
+[org/gnome/desktop/screensaver]
+picture-uri='file:///usr/share/backgrounds/aqua/aqua-ano-novo-2027.jpg'

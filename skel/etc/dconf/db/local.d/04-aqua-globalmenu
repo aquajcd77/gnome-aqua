@@ -1,0 +1,14 @@
+[org/gnome/shell/extensions/globalmenu]
+show-indicator=true
+hide-overview-button=false
+keep-activities-left=true
+show-activities-item=true
+show-menu-icons=false
+logo-icon-name='aqua-logo'
+logo-custom-icon-path='/usr/share/pixmaps/aqua-emblema.png'
+logo-distro-icon=''
+logo-icon-size=20
+desktop-app-name='Ficheiros'
+terminal-command='gnome-terminal'
+show-software-center=true
+show-force-quit=true

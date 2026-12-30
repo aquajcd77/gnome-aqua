@@ -1,0 +1,6 @@
+# Aqua Linux — favoritos do GNOME: os programas da dock
+# (gnome-dock4: sem Muse, com Meteorologia, pedido 2026-12-14).
+[org/gnome/shell]
+favorite-apps=['firefox.desktop', 'org.gnome.Nautilus.desktop', 'org.gnome.Terminal.desktop', 'org.gnome.TextEditor.desktop', 'org.gnome.Calculator.desktop', 'org.gnome.Calendar.desktop', 'org.gnome.Weather.desktop', 'org.gnome.Software.desktop', 'octopi.desktop', 'org.qbittorrent.qBittorrent.desktop', 'aqua-ollama.desktop', 'org.gnome.Settings.desktop']
+# Sem visita guiada do GNOME a tapar a janela Ollama do 1.º arranque
+welcome-dialog-last-shown-version='51.2'

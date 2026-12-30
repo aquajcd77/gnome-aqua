@@ -1,0 +1,74 @@
+# Aqua Linux — dock GNOME com ZOOM EXPERIMENTAL (Dash2Dock Animated
+# v92, dash2dock-lite@icedman.github.com). A extensão declara GNOME
+# 45-50; o "51" no metadata foi acrescentado localmente nesta
+# variante a pedido do José (2026-12-13). Pode falhar ou ser
+# instável: a variante gnome-dock anterior (Dash to Dock, sem zoom)
+# continua válida como reserva. Desligar o zoom/dock animada:
+#   gnome-extensions disable dash2dock-lite@icedman.github.com
+# e voltar a ativar o Dash to Dock nos Ajustes/Extensões se preciso.
+# Vidro: fundo branco translúcido + blur integrado (Blur my Shell).
+# Defaults neste system-db; ajustes do utilizador em "Ajustes da
+# Dock" ficam no user-db por cima e sobrevivem ao login.
+[org/gnome/shell/extensions/dash2dock-lite]
+animate-icons=true
+animate-icons-unmute=true
+animation-magnify=0.34
+animation-spread=0.75
+animation-rise=0.25
+autohide-dash=false
+dock-location=0
+panel-mode=false
+icon-size=0.37
+shrink-icons=false
+apps-icon=true
+apps-icon-front=false
+trash-icon=true
+background-color=(1.0, 1.0, 1.0, 0.30)
+blur-background=true
+border-radius=18.0
+border-thickness=0
+icon-shadow=true
+
+# Blur atrás da dock (integração Dash2Dock + Blur my Shell usa o
+# objeto de blur dash-to-dock do BMS): pipeline claro/escuro auto.
+[org/gnome/shell/extensions/blur-my-shell/dash-to-dock]
+blur=true
+pipeline-auto-mode=true
+pipeline-light='pipeline_default_light'
+pipeline-dark='pipeline_default'
+pipeline='pipeline_default_light'
+static-blur=true
+override-background=true
+style-dash-to-dock=1
+
+# Dash to Dock DESATIVADO nesta variante (a dock animada substitui-o;
+# duas docks sobrepunham-se). Defaults antigos mantidos só para quem
+# o reativar manualmente como reserva sem zoom.
+[org/gnome/shell/extensions/dash-to-dock]
+dock-position='BOTTOM'
+dock-fixed=true
+autohide=false
+intellihide=false
+extend-height=false
+height-fraction=0.90
+dash-max-icon-size=56
+icon-size-fixed=false
+transparency-mode='FIXED'
+background-opacity=0.30
+custom-background-color=true
+background-color='#ffffff'
+customize-alphas=true
+min-alpha=0.20
+max-alpha=0.45
+apply-custom-theme=true
+custom-theme-shrink=true
+running-indicator-style='DOTS'
+show-favorites=true
+show-running=true
+show-trash=true
+show-mounts=true
+show-show-apps-button=true
+show-apps-at-top=false
+apply-glossy-effect=true
+click-action='cycle-windows'
+scroll-action='do-nothing'
