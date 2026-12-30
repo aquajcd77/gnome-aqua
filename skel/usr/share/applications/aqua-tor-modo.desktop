@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Modo Tor (Privacidade)
+Comment=Ligar/desligar o tráfego do sistema pela rede Tor
+Exec=/usr/local/bin/aqua-tor-modo
+Icon=aqua-tor-modo
+Categories=Network;Security;
+Terminal=false
+Keywords=Tor;Privacidade;Onion;

@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Ollama
+Name[pt]=Ollama
+Comment=Conversar com o Ollama (escolher modelo no primeiro arranque)
+Comment[pt]=Conversar com o Ollama (escolher modelo no primeiro arranque)
+Exec=/usr/local/bin/aqua-ollama-primeiro-arranque
+Icon=aqua-ollama
+Terminal=false
+Categories=Utility;Development;
+Keywords=ollama;llm;ia;modelos;conversa;chat;
+StartupNotify=true

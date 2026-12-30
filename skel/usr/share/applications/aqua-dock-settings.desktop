@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Ajustes da Dock
+Name[pt]=Ajustes da Dock
+Name[pt_BR]=Ajustes da Dock
+GenericName=Dock
+Comment=Ajustar a dock animada: zoom, vidro, tamanho, posição e comportamento (experimental)
+Comment[pt]=Ajustar a dock animada: zoom, vidro, tamanho, posição e comportamento (experimental)
+Exec=gnome-extensions prefs dash2dock-lite@icedman.github.com
+Icon=dock
+Terminal=false
+Categories=Settings;GNOME;DesktopSettings;
+Keywords=dock;ajustes;vidro;glass;zoom;dash2dock;magnify;
+StartupNotify=true
