@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Instalar o Aqua Linux
+Name[pt]=Instalar o Aqua Linux
+Name[pt_BR]=Instalar o Aqua Linux
+Comment=Instalar o Aqua Linux neste computador
+Comment[pt]=Instalar o Aqua Linux neste computador
+Comment[pt_BR]=Instalar o Aqua Linux neste computador
+Exec=pkexec /usr/bin/calamares
+TryExec=calamares
+Icon=aqua-logo
+Terminal=false
+Categories=System;
+Keywords=install;installer;setup;calamares;instalar;
+StartupNotify=true
