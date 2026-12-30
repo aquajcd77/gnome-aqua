@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Aqua Theme
+Comment=Aplica o visual estilo macOS na sessão
+Exec=/usr/local/bin/aqua-theme.sh
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
+OnlyShowIn=GNOME;

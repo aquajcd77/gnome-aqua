@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Ollama — primeiro arranque
+Name[pt]=Ollama — primeiro arranque
+Comment=Escolher um modelo para falar com o Ollama (só na primeira vez)
+Comment[pt]=Escolher um modelo para falar com o Ollama (só na primeira vez)
+Exec=/usr/local/bin/aqua-ollama-primeiro-arranque --autostart
+Icon=aqua-ollama
+Terminal=false
+OnlyShowIn=GNOME;
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=4
+StartupNotify=false

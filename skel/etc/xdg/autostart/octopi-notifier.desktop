@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Octopi Notifier
+Name[pt]=Octopi Notifier
+Comment=Ícone de atualizações do Octopi na barra superior
+Comment[pt]=Ícone de atualizações do Octopi na barra superior
+Exec=/usr/bin/octopi-notifier
+Icon=/usr/share/icons/hicolor/scalable/apps/octopi.svg
+Terminal=false
+Categories=System;
+OnlyShowIn=GNOME;
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=5
+StartupNotify=false
